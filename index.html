@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Ranger | Drive Profits While Driving Change</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Nature SVG Definitions -->
+    <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;">
+        <defs>
+            <!-- Leaf Shape -->
+            <symbol id="leaf" viewBox="0 0 24 24">
+                <path d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z"/>
+            </symbol>
+            <!-- Tree Shape -->
+            <symbol id="tree" viewBox="0 0 24 24">
+                <path d="M12,2L8,9H11V22H13V9H16L12,2M8,9L4,16H7V22H9V16H11L8,9M16,9L12,16H15V22H17V16H20L16,9Z"/>
+            </symbol>
+            <!-- Sun Shape -->
+            <symbol id="sun" viewBox="0 0 24 24">
+                <path d="M12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9M12,2L14.39,5.42C13.65,5.15 12.84,5 12,5C11.16,5 10.35,5.15 9.61,5.42L12,2M3.34,7L7.5,6.65C6.9,7.16 6.36,7.78 5.94,8.5C5.5,9.24 5.25,10 5.11,10.79L3.34,7M3.36,17L5.12,13.23C5.26,14 5.53,14.78 5.95,15.5C6.37,16.24 6.91,16.86 7.5,17.37L3.36,17M20.65,7L18.88,10.79C18.74,10 18.47,9.23 18.05,8.5C17.63,7.78 17.1,7.15 16.5,6.64L20.65,7M20.64,17L16.5,17.36C17.09,16.85 17.62,16.22 18.04,15.5C18.46,14.77 18.73,14 18.87,13.21L20.64,17M12,22L9.59,18.56C10.33,18.83 11.14,19 12,19C12.82,19 13.63,18.83 14.37,18.56L12,22Z"/>
+            </symbol>
+            <!-- Wind Turbine -->
+            <symbol id="wind-turbine" viewBox="0 0 24 24">
+                <path d="M4,3H6V5.5L10.62,10.12C10.82,10 11.05,9.9 11.3,9.83L12,4C12,3.45 12.45,3 13,3C13.55,3 14,3.45 14,4L14.7,9.83C14.95,9.9 15.18,10 15.38,10.12L20,5.5V3H22V6L17.12,10.88C17.2,11.08 17.26,11.29 17.3,11.5L23,12C23.55,12 24,12.45 24,13C24,13.55 23.55,14 23,14L17.3,14.5C17.26,14.71 17.2,14.92 17.12,15.12L22,20V22H20V19.5L15.38,14.88C15.18,15 14.95,15.1 14.7,15.17L14,21C14,21.55 13.55,22 13,22C12.45,22 12,21.55 12,21L11.3,15.17C11.05,15.1 10.82,15 10.62,14.88L6,19.5V22H4V20L8.88,15.12C8.8,14.92 8.74,14.71 8.7,14.5L3,14C2.45,14 2,13.55 2,13C2,12.45 2.45,12 3,12L8.7,11.5C8.74,11.29 8.8,11.08 8.88,10.88L4,6V3M13,11A2,2 0 0,0 11,13A2,2 0 0,0 13,15A2,2 0 0,0 15,13A2,2 0 0,0 13,11Z"/>
+            </symbol>
+            <!-- Solar Panel -->
+            <symbol id="solar-panel" viewBox="0 0 24 24">
+                <path d="M4,2H20A2,2 0 0,1 22,4V14A2,2 0 0,1 20,16H15V20H18V22H6V20H9V16H4A2,2 0 0,1 2,14V4A2,2 0 0,1 4,2M4,4V8H11V4H4M4,14H11V10H4V14M20,14V10H13V14H20M20,4H13V8H20V4M11,16V20H13V16H11Z"/>
+            </symbol>
+            <!-- Earth/Globe -->
+            <symbol id="earth" viewBox="0 0 24 24">
+                <path d="M17.9,17.39C17.64,16.59 16.89,16 16,16H15V13A1,1 0 0,0 14,12H8V10H10A1,1 0 0,0 11,9V7H13A2,2 0 0,0 15,5V4.59C17.93,5.77 20,8.64 20,12C20,14.08 19.2,15.97 17.9,17.39M11,19.93C7.05,19.44 4,16.08 4,12C4,11.38 4.08,10.78 4.21,10.21L9,15V16A2,2 0 0,0 11,18M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2Z"/>
+            </symbol>
+            <!-- Recycle -->
+            <symbol id="recycle" viewBox="0 0 24 24">
+                <path d="M21.82,15.42L19.32,19.75C18.83,20.61 17.92,21.06 17,21H15V23L12,20L15,17V19H16.87L18.37,16.5L17.33,15.73L21.82,15.42M9.21,3.06H14.21C15.19,3.06 16.04,3.63 16.45,4.45L17.45,6.19L19.18,5.19L13.82,15.21L11.82,13.21L15.56,6.81L14.21,5.06H9.21L10.21,6.81L7.54,11.5L6.45,10.5C5.97,10.05 5.69,9.41 5.69,8.73V8.33L5.92,7.95L9.21,3.06M4.22,20.58L7.5,15.73H9.84L8.34,18.23L9.38,19L4.89,19.31L5.15,14.81L6.18,15.54L8,12.5L10.5,15H7.5L5.22,18.75C4.91,19.27 4.88,19.92 5.12,20.47L4.22,20.58Z"/>
+            </symbol>
+        </defs>
+    </svg>
+
+    <!-- Floating Leaves Container -->
+    <div class="floating-leaves" aria-hidden="true"></div>
+
+    <!-- Forest Silhouette Background -->
+    <div class="forest-silhouette" aria-hidden="true"></div>
+
+    <!-- UNDO-Style Gradient Blobs -->
+    <div class="gradient-blobs" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Rock Particles Effect -->
+    <canvas id="rock-particles" aria-hidden="true"></canvas>
+
+    <!-- Sticky WhatsApp CTA -->
+    <a href="https://wa.me/917728887567" class="whatsapp-sticky" target="_blank" aria-label="Chat on WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🌿</span>
+                <span class="logo-text">Green Ranger</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#solutions">Solutions</a></li>
+                <li><a href="#why-us">Why Us</a></li>
+                <li><a href="#clients">Clients</a></li>
+                <li><a href="#case-studies">Case Studies</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#roi-calculator" class="nav-cta">Calculate ROI</a>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- Hero Background Image -->
+        <div class="hero-bg-image" aria-hidden="true"></div>
+        <!-- Nature Decorations for Hero -->
+        <div class="hero-nature-elements" aria-hidden="true">
+            <svg class="nature-icon nature-leaf-1" width="40" height="40"><use href="#leaf"/></svg>
+            <svg class="nature-icon nature-leaf-2" width="30" height="30"><use href="#leaf"/></svg>
+            <svg class="nature-icon nature-leaf-3" width="35" height="35"><use href="#leaf"/></svg>
+            <svg class="nature-icon nature-sun" width="60" height="60"><use href="#sun"/></svg>
+            <svg class="nature-icon nature-wind" width="50" height="50"><use href="#wind-turbine"/></svg>
+            <svg class="nature-icon nature-solar" width="45" height="45"><use href="#solar-panel"/></svg>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="trust-badge">
+                    <span class="badge-flag">🇮🇳</span>
+                    <span>Govt. Certified Startup | India-Focused Execution</span>
+                </div>
+                <h1 class="hero-headline">Drive Profits While Driving Change</h1>
+                <p class="hero-subheadline">We help businesses, landowners, and investors maximize returns from green energy and carbon offset projects — using data-driven models, smart technology, and verified carbon markets.</p>
+                <div class="hero-ctas">
+                    <a href="#contact" class="btn btn-primary">
+                        <span class="btn-icon">📞</span>
+                        Get a Free Sustainability ROI Assessment
+                    </a>
+                    <a href="#" class="btn btn-secondary">
+                        <span class="btn-icon">📄</span>
+                        Download Project Deck
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Projects Executed</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">₹120Cr+</span>
+                        <span class="stat-label">Capital Deployed</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">10K+</span>
+                        <span class="stat-label">Tons CO₂ Offset</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg-pattern"></div>
+    </section>
+
+    <!-- UNDO-Style Animated Stats Bar -->
+    <section class="stats-bar">
+        <div class="stats-bar-bg"></div>
+        <div class="container">
+            <div class="stats-bar-grid">
+                <div class="stat-item">
+                    <span class="stat-counter" data-target="324330">0</span>
+                    <span class="stat-unit">tonnes of rock</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-counter" data-target="57310">0</span>
+                    <span class="stat-unit">Acres spread</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-counter" data-target="407">0</span>
+                    <span class="stat-unit">projects enriched</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-counter" data-target="71353">0</span>
+                    <span class="stat-unit">tonnes CO₂ removed</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission">
+        <div class="mission-bg-image" aria-hidden="true"></div>
+        <div class="container">
+            <div class="mission-content">
+                <span class="section-tag">Our Mission</span>
+                <h2 class="mission-headline">Sustainability should be economically inevitable, not optional.</h2>
+                <p class="mission-text">We work with enterprises, developers, and investors to turn green energy and carbon reduction initiatives into profitable, scalable assets.</p>
+                <div class="mission-benefits">
+                    <p class="mission-intro">Every ton of carbon offset isn't just a climate win — it's:</p>
+                    <ul class="benefit-list">
+                        <li>
+                            <span class="benefit-icon">💵</span>
+                            <span>A new revenue stream</span>
+                        </li>
+                        <li>
+                            <span class="benefit-icon">📊</span>
+                            <span>A stronger ESG profile</span>
+                        </li>
+                        <li>
+                            <span class="benefit-icon">🏆</span>
+                            <span>A long-term competitive advantage</span>
+                        </li>
+                    </ul>
+                </div>
+                <p class="mission-closing">From optimizing existing renewable projects to launching new carbon offset initiatives, we provide strategy, funding access, execution, and monetization — <strong>end to end.</strong></p>
+            </div>
+        </div>
+        <!-- Nature Divider -->
+        <div class="nature-divider" aria-hidden="true">
+            <div class="nature-divider-content">
+                <svg class="divider-icon" width="32" height="32"><use href="#leaf"/></svg>
+                <svg class="divider-icon" width="28" height="28"><use href="#tree"/></svg>
+                <svg class="divider-icon" width="32" height="32"><use href="#recycle"/></svg>
+                <svg class="divider-icon" width="28" height="28"><use href="#tree"/></svg>
+                <svg class="divider-icon" width="32" height="32"><use href="#leaf"/></svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section class="solutions" id="solutions">
+        <!-- Animated Trees Background -->
+        <div class="trees-bg" aria-hidden="true">
+            <div class="tree tree-1"></div>
+            <div class="tree tree-2"></div>
+            <div class="tree tree-3"></div>
+            <div class="tree tree-4"></div>
+            <div class="tree tree-5"></div>
+        </div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Core Solutions</span>
+                <h2 class="section-title">What We Do</h2>
+                <p class="section-subtitle">Productized solutions designed for maximum impact and returns</p>
+            </div>
+
+            <div class="solutions-grid">
+                <!-- Solution 1 -->
+                <div class="solution-card">
+                    <div class="solution-card-image" style="background-image: url('https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=600&q=80');"></div>
+                    <div class="solution-icon">⚡</div>
+                    <h3 class="solution-title">Maximize ROI on Green Energy Projects</h3>
+                    <p class="solution-desc">We help you extract maximum financial value from renewable assets:</p>
+                    <ul class="solution-features">
+                        <li>Revenue optimization from energy generation</li>
+                        <li>Efficiency improvements using smart energy tech</li>
+                        <li>Long-term financial modeling & yield forecasting</li>
+                        <li>Carbon credit integration where applicable</li>
+                    </ul>
+                    <div class="solution-outcome">
+                        <span class="outcome-icon">📈</span>
+                        <span class="outcome-text"><strong>Outcome:</strong> Higher IRR, faster payback, stable cash flows</span>
+                    </div>
+                </div>
+
+                <!-- Solution 2 -->
+                <div class="solution-card">
+                    <div class="solution-card-image" style="background-image: url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=600&q=80');"></div>
+                    <div class="solution-icon">🌍</div>
+                    <h3 class="solution-title">Build Profitable Carbon Offset Projects</h3>
+                    <p class="solution-desc">We design, certify, and monetize carbon offset initiatives aligned with global standards.</p>
+                    
+                    <div class="solution-subsection">
+                        <h4>Project Types</h4>
+                        <ul class="solution-features">
+                            <li>Reforestation & afforestation</li>
+                            <li>Clean energy & energy efficiency</li>
+                            <li>Sustainable agriculture & land-use projects</li>
+                        </ul>
+                    </div>
+
+                    <div class="solution-subsection">
+                        <h4>What We Handle</h4>
+                        <ul class="solution-features">
+                            <li>Project structuring</li>
+                            <li>MRV & certification readiness</li>
+                            <li>Carbon credit monetization strategies</li>
+                        </ul>
+                    </div>
+
+                    <div class="solution-outcome">
+                        <span class="outcome-icon">💰</span>
+                        <span class="outcome-text"><strong>Outcome:</strong> Verified, tradable carbon credits with recurring income</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Lifecycle -->
+            <div class="lifecycle">
+                <h3 class="lifecycle-title">Our Project Lifecycle</h3>
+                <div class="lifecycle-steps">
+                    <div class="lifecycle-step">
+                        <div class="step-number">01</div>
+                        <div class="step-content">
+                            <h4>Strategy</h4>
+                            <p>Feasibility analysis & ROI modeling</p>
+                        </div>
+                    </div>
+                    <div class="lifecycle-arrow">→</div>
+                    <div class="lifecycle-step">
+                        <div class="step-number">02</div>
+                        <div class="step-content">
+                            <h4>Structuring</h4>
+                            <p>Technical & financial architecture</p>
+                        </div>
+                    </div>
+                    <div class="lifecycle-arrow">→</div>
+                    <div class="lifecycle-step">
+                        <div class="step-number">03</div>
+                        <div class="step-content">
+                            <h4>Execution</h4>
+                            <p>Implementation & certification</p>
+                        </div>
+                    </div>
+                    <div class="lifecycle-arrow">→</div>
+                    <div class="lifecycle-step">
+                        <div class="step-number">04</div>
+                        <div class="step-content">
+                            <h4>Monetization</h4>
+                            <p>Revenue optimization & scaling</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="why-us" id="why-us">
+        <!-- Wind Turbines Decoration -->
+        <div class="wind-farm" aria-hidden="true">
+            <div class="turbine turbine-1">
+                <div class="turbine-pole"></div>
+                <div class="turbine-blades"><span></span><span></span><span></span></div>
+            </div>
+            <div class="turbine turbine-2">
+                <div class="turbine-pole"></div>
+                <div class="turbine-blades"><span></span><span></span><span></span></div>
+            </div>
+            <div class="turbine turbine-3">
+                <div class="turbine-pole"></div>
+                <div class="turbine-blades"><span></span><span></span><span></span></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Value Propositions</span>
+                <h2 class="section-title">Why Clients Choose Green Ranger</h2>
+            </div>
+
+            <div class="value-props-grid">
+                <div class="value-prop">
+                    <div class="value-icon">💵</div>
+                    <h3>Higher Returns, Faster</h3>
+                    <p>We improve project economics by optimizing output, reducing inefficiencies, and unlocking additional revenue streams such as carbon credits and incentives.</p>
+                </div>
+
+                <div class="value-prop">
+                    <div class="value-icon">🌍</div>
+                    <h3>Carbon Offsets That Earn</h3>
+                    <p>We convert emissions reductions into verified, tradable carbon credits aligned with international standards — turning sustainability into income.</p>
+                </div>
+
+                <div class="value-prop">
+                    <div class="value-icon">⚡</div>
+                    <h3>Smart Technology Integration</h3>
+                    <p>We deploy analytics, IoT, and AI-driven monitoring to automate energy systems, cut operational costs, and boost output reliability.</p>
+                </div>
+
+                <div class="value-prop">
+                    <div class="value-icon">🌱</div>
+                    <h3>Nature-Based Impact</h3>
+                    <p>Our land-use and afforestation projects restore ecosystems while generating income through long-term carbon sequestration.</p>
+                </div>
+
+                <div class="value-prop">
+                    <div class="value-icon">💸</div>
+                    <h3>Green Financing Unlocked</h3>
+                    <p>We help access climate-focused capital, government subsidies, and ESG-aligned private funding — all structured for faster execution and scale.</p>
+                </div>
+
+                <div class="value-prop">
+                    <div class="value-icon">🔁</div>
+                    <h3>End-to-End Project Execution</h3>
+                    <p>From feasibility to certification and monetization — we manage technical, legal, financial, and market execution so clients stay focused on growth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ROI Calculator Section -->
+    <section class="roi-calculator" id="roi-calculator">
+        <!-- Solar Panels Decoration -->
+        <div class="solar-array" aria-hidden="true">
+            <div class="solar-panel-row">
+                <div class="solar-panel-unit"></div>
+                <div class="solar-panel-unit"></div>
+                <div class="solar-panel-unit"></div>
+                <div class="solar-panel-unit"></div>
+            </div>
+            <div class="solar-panel-row">
+                <div class="solar-panel-unit"></div>
+                <div class="solar-panel-unit"></div>
+                <div class="solar-panel-unit"></div>
+            </div>
+        </div>
+        <!-- Sun Rays -->
+        <div class="sun-rays" aria-hidden="true">
+            <div class="sun-center"></div>
+            <div class="ray ray-1"></div>
+            <div class="ray ray-2"></div>
+            <div class="ray ray-3"></div>
+            <div class="ray ray-4"></div>
+            <div class="ray ray-5"></div>
+            <div class="ray ray-6"></div>
+            <div class="ray ray-7"></div>
+            <div class="ray ray-8"></div>
+        </div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Free Tool</span>
+                <h2 class="section-title">Sustainability ROI Calculator</h2>
+                <p class="section-subtitle">Get an instant estimate of your potential returns</p>
+            </div>
+
+            <div class="calculator-container">
+                <form class="calculator-form" id="roiForm">
+                    <div class="form-group">
+                        <label for="projectType">Project Type</label>
+                        <select id="projectType" required>
+                            <option value="">Select project type</option>
+                            <option value="solar">Solar Energy</option>
+                            <option value="wind">Wind Energy</option>
+                            <option value="afforestation">Afforestation</option>
+                            <option value="energy-efficiency">Energy Efficiency</option>
+                            <option value="sustainable-agriculture">Sustainable Agriculture</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="investmentSize">Investment Size (₹)</label>
+                        <select id="investmentSize" required>
+                            <option value="">Select investment range</option>
+                            <option value="10">₹10 Lakhs - ₹50 Lakhs</option>
+                            <option value="50">₹50 Lakhs - ₹1 Crore</option>
+                            <option value="100">₹1 Crore - ₹5 Crore</option>
+                            <option value="500">₹5 Crore - ₹10 Crore</option>
+                            <option value="1000">₹10 Crore+</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="landArea">Land Area (Acres) - if applicable</label>
+                        <input type="number" id="landArea" placeholder="Enter land area" min="0">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="timeline">Expected Timeline</label>
+                        <select id="timeline" required>
+                            <option value="">Select timeline</option>
+                            <option value="6">6 months</option>
+                            <option value="12">1 year</option>
+                            <option value="24">2 years</option>
+                            <option value="36">3+ years</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">Calculate Estimated ROI</button>
+                </form>
+
+                <div class="calculator-result" id="calculatorResult">
+                    <h3>Your Estimated Returns</h3>
+                    <div class="result-cards">
+                        <div class="result-card">
+                            <span class="result-label">Estimated Annual Revenue</span>
+                            <span class="result-value" id="annualRevenue">--</span>
+                        </div>
+                        <div class="result-card">
+                            <span class="result-label">Potential Carbon Credits</span>
+                            <span class="result-value" id="carbonCredits">--</span>
+                        </div>
+                        <div class="result-card">
+                            <span class="result-label">Payback Period</span>
+                            <span class="result-value" id="paybackPeriod">--</span>
+                        </div>
+                        <div class="result-card">
+                            <span class="result-label">5-Year ROI</span>
+                            <span class="result-value" id="fiveYearROI">--</span>
+                        </div>
+                    </div>
+                    <p class="result-disclaimer">* These are estimated projections. Actual returns may vary based on project specifics.</p>
+                    <a href="#contact" class="btn btn-primary">Get Detailed Analysis</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who We Work With -->
+    <section class="clients" id="clients">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Clients</span>
+                <h2 class="section-title">Who We Work With</h2>
+            </div>
+
+            <div class="clients-grid">
+                <div class="client-type">
+                    <div class="client-icon">🏢</div>
+                    <h3>Corporates</h3>
+                    <p>Aiming for net-zero & ESG compliance</p>
+                </div>
+                <div class="client-type">
+                    <div class="client-icon">⚡</div>
+                    <h3>Renewable Energy Developers</h3>
+                    <p>Seeking optimization & additional revenue</p>
+                </div>
+                <div class="client-type">
+                    <div class="client-icon">🌾</div>
+                    <h3>Landowners & Agricultural Groups</h3>
+                    <p>Looking to monetize land assets</p>
+                </div>
+                <div class="client-type">
+                    <div class="client-icon">💼</div>
+                    <h3>Impact Investors & Climate Funds</h3>
+                    <p>Deploying capital for returns + impact</p>
+                </div>
+                <div class="client-type">
+                    <div class="client-icon">🏗️</div>
+                    <h3>Real Estate & Infrastructure</h3>
+                    <p>Integrating sustainability for value</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section class="case-studies" id="case-studies">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Success Stories</span>
+                <h2 class="section-title">Case Studies</h2>
+            </div>
+
+            <div class="case-studies-grid">
+                <div class="case-study-card">
+                    <div class="case-study-image" style="background-image: url('https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=800&q=80');">
+                        <div class="case-study-tag">Solar Energy</div>
+                    </div>
+                    <div class="case-study-content">
+                        <h3>50MW Solar Farm Optimization</h3>
+                        <p class="case-study-client">Manufacturing Company, Gujarat</p>
+                        <div class="case-study-metrics">
+                            <div class="metric">
+                                <span class="metric-value">+18%</span>
+                                <span class="metric-label">Energy Output</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">₹3.2Cr</span>
+                                <span class="metric-label">Additional Revenue</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">12mo</span>
+                                <span class="metric-label">Payback</span>
+                            </div>
+                        </div>
+                        <a href="#contact" class="case-study-link">Read Full Case Study →</a>
+                    </div>
+                </div>
+
+                <div class="case-study-card">
+                    <div class="case-study-image afforestation" style="background-image: url('https://images.unsplash.com/photo-1511497584788-876760111969?w=800&q=80');">
+                        <div class="case-study-tag">Carbon Offset</div>
+                    </div>
+                    <div class="case-study-content">
+                        <h3>500 Acre Afforestation Project</h3>
+                        <p class="case-study-client">Agricultural Group, Rajasthan</p>
+                        <div class="case-study-metrics">
+                            <div class="metric">
+                                <span class="metric-value">8,500</span>
+                                <span class="metric-label">Tons CO₂/Year</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">₹1.8Cr</span>
+                                <span class="metric-label">Carbon Credit Revenue</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">Verra</span>
+                                <span class="metric-label">Certified</span>
+                            </div>
+                        </div>
+                        <a href="#contact" class="case-study-link">Read Full Case Study →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Showcase Gallery -->
+    <section class="image-gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Visual Journey</span>
+                <h2 class="section-title">A Glimpse Into Our World</h2>
+                <p class="section-subtitle">Explore the tangible impact of our work through stunning photography.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800&q=80');">
+                    <div class="gallery-item-overlay">
+                        <h3>Lush Forests</h3>
+                        <p>Reforestation projects that breathe life back into our planet.</p>
+                    </div>
+                </div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=800&q=80');">
+                    <div class="gallery-item-overlay">
+                        <h3>Solar Energy</h3>
+                        <p>Harnessing the power of the sun for a cleaner tomorrow.</p>
+                    </div>
+                </div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?w=800&q=80');">
+                    <div class="gallery-item-overlay">
+                        <h3>Green Agriculture</h3>
+                        <p>Sustainable farming techniques for our planet.</p>
+                    </div>
+                </div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=800&q=80');">
+                    <div class="gallery-item-overlay">
+                        <h3>Wind Power</h3>
+                        <p>Clean renewable energy from wind turbines.</p>
+                    </div>
+                </div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?w=800&q=80');">
+                    <div class="gallery-item-overlay">
+                        <h3>Coastal Conservation</h3>
+                        <p>Protecting our oceans and marine ecosystems.</p>
+                    </div>
+                </div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1511497584788-876760111969?w=800&q=80');">
+                    <div class="gallery-item-overlay">
+                        <h3>Forest Restoration</h3>
+                        <p>Bringing life back to degraded forest lands.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section - UNDO Style -->
+    <section class="testimonials">
+        <div class="testimonials-bg-image" aria-hidden="true"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What They Say</span>
+                <h2 class="section-title">Trusted by Industry Leaders</h2>
+            </div>
+            <div class="testimonial-carousel">
+                <div class="testimonial-track">
+                    <div class="testimonial-card">
+                        <div class="quote-icon">❝</div>
+                        <p class="testimonial-text">"Green Ranger represents the rare intersection where sustainability and profitability meet. Their data-driven approach to carbon credits has transformed our ESG strategy."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">RS</div>
+                            <div class="author-info">
+                                <strong>Rajesh Sharma</strong>
+                                <span>CEO, Solar Industries</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="quote-icon">❝</div>
+                        <p class="testimonial-text">"The ROI on our afforestation project exceeded expectations. Green Ranger's end-to-end execution made the entire process seamless."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">PM</div>
+                            <div class="author-info">
+                                <strong>Priya Mehta</strong>
+                                <span>Director, AgriTech Corp</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="quote-icon">❝</div>
+                        <p class="testimonial-text">"Their carbon credit monetization strategy generated significant recurring revenue for our unused land assets. Highly recommended for landowners."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">AK</div>
+                            <div class="author-info">
+                                <strong>Amit Kumar</strong>
+                                <span>Land Developer, Rajasthan</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-nav">
+                    <button class="carousel-btn prev" aria-label="Previous">←</button>
+                    <div class="carousel-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button class="carousel-btn next" aria-label="Next">→</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Standards & Certifications -->
+    <section class="standards">
+        <div class="container">
+            <p class="standards-title">Aligned with Global Standards</p>
+            <div class="standards-logos">
+                <div class="standard-logo">
+                    <span class="standard-name">Verra VCS</span>
+                </div>
+                <div class="standard-logo">
+                    <span class="standard-name">Gold Standard</span>
+                </div>
+                <div class="standard-logo">
+                    <span class="standard-name">UNFCCC CDM</span>
+                </div>
+                <div class="standard-logo">
+                    <span class="standard-name">ISO 14064</span>
+                </div>
+                <div class="standard-logo">
+                    <span class="standard-name">GRI Standards</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Operations Map - UNDO Style -->
+    <section class="global-ops">
+        <div class="global-ops-bg-image" aria-hidden="true"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Reach</span>
+                <h2 class="section-title">Pan-India Operations</h2>
+                <p class="section-subtitle">Active projects across multiple states with expanding footprint</p>
+            </div>
+            <div class="map-container">
+                <div class="india-map">
+                    <!-- Stylized India Map SVG -->
+                    <svg viewBox="0 0 400 450" class="map-svg">
+                        <path class="map-outline" d="M200,20 L280,40 L320,80 L340,150 L350,220 L340,280 L300,340 L260,380 L200,420 L140,380 L100,340 L60,280 L50,220 L60,150 L80,80 L120,40 Z" />
+                        <!-- Active regions with pulse -->
+                        <circle class="map-point active" cx="180" cy="180" r="8" data-location="Rajasthan"/>
+                        <circle class="map-point" cx="240" cy="200" r="6" data-location="Gujarat"/>
+                        <circle class="map-point" cx="280" cy="280" r="6" data-location="Maharashtra"/>
+                        <circle class="map-point" cx="200" cy="320" r="5" data-location="Karnataka"/>
+                        <circle class="map-point" cx="160" cy="140" r="5" data-location="Punjab"/>
+                    </svg>
+                    <!-- Location Labels -->
+                    <div class="map-labels">
+                        <span class="map-label" style="top: 38%; left: 35%;">Rajasthan<br><small>HQ • 25+ Projects</small></span>
+                        <span class="map-label" style="top: 42%; left: 55%;">Gujarat<br><small>12 Projects</small></span>
+                        <span class="map-label" style="top: 60%; left: 65%;">Maharashtra<br><small>8 Projects</small></span>
+                    </div>
+                </div>
+                <div class="ops-stats">
+                    <div class="ops-stat">
+                        <div class="ops-stat-icon">🗺️</div>
+                        <div class="ops-stat-content">
+                            <span class="ops-stat-number">5+</span>
+                            <span class="ops-stat-label">States Active</span>
+                        </div>
+                    </div>
+                    <div class="ops-stat">
+                        <div class="ops-stat-icon">🌱</div>
+                        <div class="ops-stat-content">
+                            <span class="ops-stat-number">50+</span>
+                            <span class="ops-stat-label">Projects Live</span>
+                        </div>
+                    </div>
+                    <div class="ops-stat">
+                        <div class="ops-stat-icon">👥</div>
+                        <div class="ops-stat-content">
+                            <span class="ops-stat-number">200+</span>
+                            <span class="ops-stat-label">Partner Farmers</span>
+                        </div>
+                    </div>
+                    <div class="ops-stat">
+                        <div class="ops-stat-icon">📈</div>
+                        <div class="ops-stat-content">
+                            <span class="ops-stat-number">2026</span>
+                            <span class="ops-stat-label">National Expansion</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <!-- Nature Scene Background -->
+        <div class="cta-bg-image" aria-hidden="true"></div>
+        <div class="cta-nature-scene" aria-hidden="true">
+            <div class="mountain mountain-1"></div>
+            <div class="mountain mountain-2"></div>
+            <div class="mountain mountain-3"></div>
+            <div class="cta-trees">
+                <div class="cta-tree cta-tree-1"></div>
+                <div class="cta-tree cta-tree-2"></div>
+                <div class="cta-tree cta-tree-3"></div>
+                <div class="cta-tree cta-tree-4"></div>
+                <div class="cta-tree cta-tree-5"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Monetize Sustainability?</h2>
+                <p>Whether you're optimizing an existing project or planning a new one, we'll show you exactly where the returns come from.</p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-primary btn-large">
+                        👉 Book a Free Strategy Call
+                    </a>
+                    <a href="https://wa.me/917728887567" class="btn btn-whatsapp btn-large" target="_blank">
+                        💬 WhatsApp Us Instantly
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag">Get in Touch</span>
+                    <h2>Let's Discuss Your Project</h2>
+                    <p>Fill out the form and our team will get back to you within 24 hours with a customized analysis.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">🏢</span>
+                            <div>
+                                <strong>Green Ranger Solution</strong>
+                                <p>Rajasthan, India</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <a href="tel:+917728887567">+91-7728887567</a>
+                                <a href="tel:+919413560705">+91-9413560705</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">💬</span>
+                            <div>
+                                <a href="https://wa.me/917728887567" target="_blank">WhatsApp Available</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="trust-badges">
+                        <div class="badge">
+                            <span>🏅</span>
+                            <span>Govt. Certified Startup</span>
+                        </div>
+                        <div class="badge">
+                            <span>🇮🇳</span>
+                            <span>Made in India</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="your@email.com">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+91-XXXXXXXXXX">
+                        </div>
+                        <div class="form-group">
+                            <label for="company">Company</label>
+                            <input type="text" id="company" name="company" placeholder="Company name">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactProjectType">Project Type *</label>
+                        <select id="contactProjectType" name="projectType" required>
+                            <option value="">Select project type</option>
+                            <option value="solar">Solar Energy Optimization</option>
+                            <option value="wind">Wind Energy Optimization</option>
+                            <option value="carbon-offset">Carbon Offset Project</option>
+                            <option value="afforestation">Afforestation</option>
+                            <option value="energy-efficiency">Energy Efficiency</option>
+                            <option value="consulting">Sustainability Consulting</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contactInvestment">Investment Size</label>
+                            <select id="contactInvestment" name="investmentSize">
+                                <option value="">Select range</option>
+                                <option value="<50L">Under ₹50 Lakhs</option>
+                                <option value="50L-1Cr">₹50 Lakhs - ₹1 Crore</option>
+                                <option value="1Cr-5Cr">₹1 Crore - ₹5 Crore</option>
+                                <option value="5Cr-10Cr">₹5 Crore - ₹10 Crore</option>
+                                <option value=">10Cr">₹10 Crore+</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactTimeline">Expected Timeline</label>
+                            <select id="contactTimeline" name="timeline">
+                                <option value="">Select timeline</option>
+                                <option value="immediate">Immediate (< 3 months)</option>
+                                <option value="short">Short-term (3-6 months)</option>
+                                <option value="medium">Medium-term (6-12 months)</option>
+                                <option value="long">Long-term (1+ year)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Project Details</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tell us about your project, goals, and any specific requirements..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">Submit Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- As Featured In - UNDO Style -->
+    <section class="featured-in">
+        <div class="container">
+            <p class="featured-title">As Featured In</p>
+            <div class="featured-logos">
+                <div class="featured-logo">
+                    <span class="logo-text">Economic Times</span>
+                </div>
+                <div class="featured-logo">
+                    <span class="logo-text">YourStory</span>
+                </div>
+                <div class="featured-logo">
+                    <span class="logo-text">Inc42</span>
+                </div>
+                <div class="featured-logo">
+                    <span class="logo-text">Business Standard</span>
+                </div>
+                <div class="featured-logo">
+                    <span class="logo-text">Mint</span>
+                </div>
+            </div>
+            <a href="#" class="featured-link">Read More →</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- Footer Nature Elements -->
+        <div class="footer-nature" aria-hidden="true">
+            <svg class="footer-leaf footer-leaf-1" width="20" height="20"><use href="#leaf"/></svg>
+            <svg class="footer-leaf footer-leaf-2" width="16" height="16"><use href="#leaf"/></svg>
+            <svg class="footer-leaf footer-leaf-3" width="18" height="18"><use href="#leaf"/></svg>
+            <svg class="footer-earth" width="100" height="100"><use href="#earth"/></svg>
+        </div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">🌿</span>
+                        <span class="logo-text">Green Ranger</span>
+                    </a>
+                    <p>Turning sustainability into profitable, scalable assets.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Solutions</h4>
+                        <ul>
+                            <li><a href="#solutions">Green Energy Optimization</a></li>
+                            <li><a href="#solutions">Carbon Offset Projects</a></li>
+                            <li><a href="#roi-calculator">ROI Calculator</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#why-us">Why Us</a></li>
+                            <li><a href="#case-studies">Case Studies</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Contact</h4>
+                        <ul>
+                            <li><a href="tel:+917728887567">+91-7728887567</a></li>
+                            <li><a href="tel:+919413560705">+91-9413560705</a></li>
+                            <li><a href="https://wa.me/917728887567">WhatsApp</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Green Ranger Solution. All rights reserved.</p>
+                <p>🏅 Govt. Certified Startup | 🇮🇳 India-Focused Execution</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
