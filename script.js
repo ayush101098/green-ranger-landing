@@ -5,9 +5,9 @@
 // Wait for DOM to load
 document.addEventListener('DOMContentLoaded', () => {
     initCustomCursor();
-    initParticles();
-    initRockParticles();
-    initFloatingLeaves();
+    // initParticles(); // Disabled for immediate content visibility
+    // initRockParticles(); // Disabled for immediate content visibility
+    // initFloatingLeaves(); // Disabled for immediate content visibility
     initScrollReveal();
     initNavigation();
     initROICalculator();
@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initStatsBarCounter();
     initTestimonialCarousel();
     initParallax();
-    initNatureAnimations();
+    // initNatureAnimations(); // Disabled for immediate content visibility
     initSectionReveal();
     addGridBackground();
 });
